@@ -1,0 +1,111 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-image: url('7280763.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 30%; /* moved down */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+/* Overlay for transparency */
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* 0.5 = 50% transparent */
+    z-index: -1; /* behind the content */
+}
+/* Main container */
+/* Main container */
+div {
+    background: rgba(255, 255, 255, 0.85); /* light translucent */
+    border-radius: 16px;
+    padding: 3rem;             /* more inner spacing */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+    min-width: 400px;          /* was 320px, now bigger */
+    max-width: 600px;          /* so it doesn't stretch too wide */
+}
+
+
+/* Heading */
+h1 {
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    color: #333;
+}
+
+/* Input and button container */
+.input-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+#city-input {
+    padding: 0.6rem;
+    border: 2px solid #ffcc00;
+    border-radius: 8px 0 0 8px;
+    width: 160px;
+    outline: none;
+    background-color: white;
+}
+
+#city-input:focus {
+    border-color: #3399ff;
+}
+
+/* Weather Button */
+#get-weather-btn {
+    padding: 0.6rem 1.2rem;
+    background-color: #ffcc00; /* yellow from umbrella */
+    color: #333;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#get-weather-btn:hover {
+    background-color: #ffdb4d;
+}
+
+/* Weather Info Styling */
+#weather-info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+#weather-info p {
+    font-size: 1rem;
+    margin: 0.3rem 0;
+    color: #444;
+}
+
+/* Error message */
+#error-message {
+    color: #d9534f;
+    margin-top: 1rem;
+}
+
+/* Hidden by default */
+.hidden {
+    display: none;
+}
+
+#description {
+    color: #333;
+}
+
+
+
+
